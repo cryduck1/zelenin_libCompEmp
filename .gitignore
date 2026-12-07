@@ -1,0 +1,20 @@
+# .NET build output
+bin/
+obj/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# Test results and coverage
+TestResults/
+coverage*.xml
+coverage*.json
+coverage*.info
+
+# Local tools
+.dotnet/
+*.pdf

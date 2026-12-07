@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Автор: Arseniy Zelenin -->
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>libCompEmp</RootNamespace>
+    <AssemblyName>libCompEmp</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>Arseniy Zelenin</Authors>
+    <Company>Arseniy Zelenin</Company>
+    <Product>libCompEmp</Product>
+    <Copyright>Copyright (c) 2026 Arseniy Zelenin</Copyright>
+  </PropertyGroup>
+
+</Project>
